@@ -40,8 +40,8 @@ TEXT = {
     'lead': ('Diseño y construyo plataformas de datos e IA gobernadas y confiables que ayudan a las organizaciones a decidir mejor y a crecer con impacto real.',
              'I design and build governed, reliable data and AI platforms that help organisations make better decisions and grow with real impact.'),
     'about.title': ('Sobre mí', 'About me'),
-    'about.0': ('Llevo casi una década construyendo plataformas de datos: primero en banca (BBVA Next Technologies, Santander Global Tech), después en StratioBD y hoy en Savana, donde lidero Data Management en salud digital.',
-                'For almost a decade I have been building data platforms: first in banking (BBVA Next Technologies, Santander Global Tech), then at StratioBD and today at Savana, where I lead Data Management in digital health.'),
+    'about.0': ('Llevo casi una década construyendo plataformas de datos: empecé en Autana con analítica social y geográfica, pasé por la banca (BBVA Next Technologies, Santander Global Tech) y por StratioBD, y hoy lidero Data Management en salud digital en Savana.',
+                'For almost a decade I have been building data platforms: I started at Autana with social and geographic analytics, moved through banking (BBVA Next Technologies, Santander Global Tech) and StratioBD, and today I lead Data Management in digital health at Savana.'),
     'about.1': ('Me obsesiona que el dato sea algo en lo que se pueda confiar: gobernado, interoperable (HL7 FHIR, OMOP CDM) y con una calidad que se mide (UNE 0081). Tengo la certificación CDMP de DAMA International.',
                 'I am obsessed with data people can trust: governed, interoperable (HL7 FHIR, OMOP CDM) and with measurable quality (UNE 0081). I hold the CDMP certification from DAMA International.'),
     'about.2': ('Y como aprender sigue siendo algo humano, fundé <a href="/academy/">IsAcademy</a> para enseñar a pensar con datos e IA.',
@@ -117,7 +117,7 @@ ALAN = {
         },
         'faq': [
             {'q': '¿Quién es Ismael?', 'keywords': ['quien', 'ismael', 'sarmiento', 'presentacion', 'sobre'],
-             'a': 'Ismael Sarmiento diseña y construye plataformas de datos e IA, y es el fundador de IsAcademy. Lleva casi una década construyendo plataformas de datos: primero en banca (BBVA Next Technologies, Santander Global Tech), después en StratioBD y hoy en Savana, donde lidera Data Management en salud digital. Tiene la certificación CDMP de DAMA International.',
+             'a': 'Ismael Sarmiento diseña y construye plataformas de datos e IA, y es el fundador de IsAcademy. Lleva casi una década construyendo plataformas de datos: empezó en Autana con analítica social y geográfica, pasó por la banca (BBVA Next Technologies, Santander Global Tech) y por StratioBD, y hoy lidera Data Management en salud digital en Savana. Tiene la certificación CDMP de DAMA International.',
              'actions': [{'label': 'Ver IsProfile', 'href': '/profile/'}]},
             {'q': '¿Cuál es su foco principal?', 'keywords': ['foco', 'principal', 'perfil', 'especializacion'],
              'a': 'Su foco es diseñar y construir plataformas de datos e IA gobernadas y confiables que ayudan a las organizaciones a decidir mejor y a crecer con impacto real, combinando ejecución técnica, criterio arquitectónico y liderazgo de equipos.'},
@@ -163,7 +163,7 @@ ALAN = {
         },
         'faq': [
             {'q': 'Who is Ismael?', 'keywords': ['who', 'ismael', 'sarmiento', 'introduction', 'about'],
-             'a': 'Ismael Sarmiento designs and builds data and AI platforms, and is the founder of IsAcademy. For almost a decade he has been building data platforms: first in banking (BBVA Next Technologies, Santander Global Tech), then at StratioBD and today at Savana, where he leads Data Management in digital health. He holds the CDMP certification from DAMA International.',
+             'a': 'Ismael Sarmiento designs and builds data and AI platforms, and is the founder of IsAcademy. For almost a decade he has been building data platforms: he started at Autana with social and geographic analytics, moved through banking (BBVA Next Technologies, Santander Global Tech) and StratioBD, and today he leads Data Management in digital health at Savana. He holds the CDMP certification from DAMA International.',
              'actions': [{'label': 'View IsProfile', 'href': '/profile/?lang=en'}]},
             {'q': 'What is his main focus?', 'keywords': ['focus', 'main', 'specialization', 'profile'],
              'a': 'His focus is designing and building governed, reliable data and AI platforms that help organisations make better decisions and grow with real impact, combining technical execution, architectural judgment and team leadership.'},
